@@ -940,6 +940,26 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Watchify ATV"
+    targets: [AndroidTV]
+    oss: https://github.com/tbreitha/jellyfin-tuner-tags/tree/android-tv
+    official: false
+    beta: true
+    downloads:
+      - type: github
+        owner: tbreitha
+        repo: jellyfin-tuner-tags
+
+  - name: "Watchify"
+    targets: [Android]
+    oss: https://github.com/tbreitha/jellyfin-tuner-tags/tree/android-aa
+    official: false
+    beta: true
+    downloads:
+      - type: github
+        owner: tbreitha
+        repo: jellyfin-tuner-tags
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
